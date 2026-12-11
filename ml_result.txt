@@ -1,0 +1,22 @@
+Day 6 - Machine Learning and Deep Learning
+
+1. Supervised Learning
+Score: 2 of 3
+
+2. Unsupervised Learning
+Final Centres: [2.0, 10.5]
+
+3. Day 6 - Image Classification
+
+Class 1: Pen
+Class 2: Book
+
+Training images:
+Pen: 33
+Book: 30
+
+Testing:
+Pen prediction: 100%
+Book prediction: 100%
+
+Model trained successfully.
