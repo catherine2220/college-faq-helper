@@ -47,5 +47,5 @@ Python and Flask (existing project).
 
 ## Approval
 
-Approved by: Pending teacher approval
-Date: Pending
+Approved by: Shamuga Priya M
+Date: 30/12/2026
