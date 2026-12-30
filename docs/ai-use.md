@@ -6,4 +6,4 @@
 
 Rule: AI proposes, people decide. We can explain every file we submit.
 
-| 2026-12-30 | ChatGPT | Drafted six requirements and three user stories | Reviewed requirement IDs R1–R6 and their pass tests | Created docs/requirements.md |
+| 2026-12-28 | ChatGPT | Drafted six requirements and three user stories | Reviewed requirement IDs R1–R6 and their pass tests | Created docs/requirements.md |
